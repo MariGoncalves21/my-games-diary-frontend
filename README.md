@@ -1,32 +1,39 @@
-# React + TypeScript + Vite
+Portfólio Pessoal — Marileide Gonçalves
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Este projeto consiste em um portfólio pessoal desenvolvido para apresentar projetos, habilidades e certificados na área de tecnologia, reunindo informações profissionais e formas de contato em um só lugar.
 
-Currently, two official plugins are available:
+Tecnologias utilizadas
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+"HTML5" (https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+"CSS3" (https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+"JavaScript" (https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-## React Compiler
+Funcionalidades
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Apresentação pessoal| Projetos
+Informações sobre a desenvolvedora.| Exibição dos projetos desenvolvidos.
+Certificados| Contato
+Exibição de cursos e certificações.| Acesso às redes profissionais.
+Design responsivo| 
+Adaptação para diferentes dispositivos.| 
 
-## Expanding the Oxlint configuration
+Executando o projeto
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
+Passo| Instrução
+1| Clone ou baixe este repositório.
+2| Acesse a pasta do projeto.
+3| Abra o arquivo "index.html" em seu navegador.
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
+Contato
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+Plataforma| Perfil
+GitHub| "MariGoncalves21" (https://github.com/MariGoncalves21)
+LinkedIn| "Meu perfil" (https://br.linkedin.com/in/marileide-gon%C3%A7alves-035b4828a)
+
+Licença
+
+Este projeto está distribuído sob a licença MIT. Consulte o arquivo "LICENSE" para mais informações.
+
+---
+
+Desenvolvido por Marileide Gonçalves.
